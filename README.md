@@ -6,6 +6,29 @@ This repository contains the **benchmark instances** and **experiment results** 
 The file formats are described in the README file of each directory.
 
 
+## Paper and Citation
+
+Lee, S., Han, S., & Kim, B.-I. (2026).
+[Graph partitioning-based matheuristic for residential waste collection problem with visual attractiveness and turn penalty](https://doi.org/10.1016/j.ejor.2025.11.035).
+*European Journal of Operational Research, 332*(2), 443–456.
+
+If you use the benchmark instances or experimental results in your research, please cite the paper.
+
+```bibtex
+@article{lee2026graph,
+  author  = {Lee, Seungyeop and Han, Sangil and Kim, Byung-In},
+  title   = {Graph partitioning-based matheuristic for residential waste collection problem with visual attractiveness and turn penalty},
+  journal = {European Journal of Operational Research},
+  year    = {2026},
+  volume  = {332},
+  number  = {2},
+  pages   = {443--456},
+  doi     = {10.1016/j.ejor.2025.11.035}
+}
+```
+
+---
+
 ## Repository Structure and Guide
 
 This repository is organized to clearly separate **benchmark instances** from **experiment results**, with each part containing its own documentation for clarity.
